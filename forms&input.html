@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<link rel="stylesheet" href="forms&input.css">
+<body>
+    
+        <h1> CONTACT FORM</h1>
+    
+    <form action=" submit">
+        <div>
+        <label for=" first name">firstname </label>
+        <input type="text" placeholder="BELLA"/>
+         <label for=" password">password </label>
+        <input type="password">
+        </div>
+        <div>
+        <label for=" email">Email</label>
+        <input type="email" placeholder="oceanpink@example.com" required/>
+        
+        <label for=" age">age </label>
+        <input type="number" min="18" max="30"/>
+        <input type="date">
+
+        <input type="checkbox">
+        <label for=" agree">i agree to the terms</label>
+        </div>
+
+        <div>
+            <input type="radio" name gender>
+            <label for="female"> female</label>
+            <input type="radio" name gender>
+            <label for=" male">male</label>
+
+            <label for=" country"> country</label>
+            <select name="" id="">
+            <option value=""> select a country</option>
+            <option value="ng">Nigeria</option>
+            <option value="gh"> Ghana</option>
+            <option value="ke"> kenya</option>
+            </select>
+
+
+            <label for="message">Message</label>
+            <textarea
+             name="message" 
+             id="" 
+             placeholder=" write your message here"
+             ></textarea>
+        </div>
+
+        <div>
+            <!-- submit form  -->
+             <button type=" submit"> submit</button>
+             <button type=" reset"> reset</button>
+             <button type=" button"> click <menu></menu></button>
+        </div>
+    </form>
+</body>
+</html>

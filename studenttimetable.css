@@ -1,0 +1,428 @@
+/* BASIC RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #F5F7FA;
+    color: #142B49;
+}
+
+/* STUDENT DASHBOARD LAYOUT */
+
+.student-layout {
+    display: flex;
+    min-height: 100vh;
+    align-items: stretch;
+}
+/* SIDEBAR */
+
+.student-sidebar {
+    width: 240px;
+    min-height: 100vh;
+    background: #102D4F;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+.student-sidebar h3 {
+    color: #D9B66F;
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.student-sidebar a {
+    text-decoration: none;
+    color: #E6EDF5;
+    padding: 13px 15px;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+.student-sidebar a:hover {
+    background: #D9B66F;
+    color: #102D4F;
+}
+
+.student-sidebar a.active {
+    background: #D9B66F;
+    color: #102D4F;
+}
+
+.student-sidebar .logout {
+    margin-top: auto;
+    color: #D9B66F;
+}
+
+/* SIDEBAR NAVIGATION */
+
+.sidebar-toggle {
+    display: none;
+}
+
+.sidebar-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+.sidebar-header h3 {
+    margin-bottom: 0;
+}
+
+.sidebar-toggle-label {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    width: 38px;
+    height: 38px;
+    border-radius: 8px;
+    border: 1px solid rgba(217, 182, 111, 0.4);
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.sidebar-toggle-label span {
+    display: block;
+    width: 18px;
+    height: 2px;
+    background: #D9B66F;
+    border-radius: 2px;
+}
+
+.sidebar-links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+}
+
+.sidebar-links a {
+    display: block;
+    width: 100%;
+}
+
+
+/* MAIN CONTENT */
+
+.student-content {
+    flex: 1;
+    min-width: 0;
+    padding: 35px;
+}
+
+.welcome-title {
+    font-size: 27px;
+    margin-bottom: 30px;
+}
+
+/* TIMETABLE HEADING */
+
+.timetable-heading {
+    margin-bottom: 30px;
+}
+
+.timetable-heading h1 {
+    font-size: 27px;
+    margin-bottom: 10px;
+    color: #142B49;
+}
+
+.timetable-heading p {
+    color: #718096;
+    font-size: 15px;
+}
+
+
+/* TIMETABLE INFORMATION */
+
+.timetable-info {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.timetable-card {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    border: 1px solid #EDF0F4;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.04);
+}
+
+.timetable-card p {
+    color: #718096;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.timetable-card h3 {
+    color: #142B49;
+    font-size: 19px;
+}
+
+
+/* WEEKLY TIMETABLE */
+
+.weekly-timetable {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #EDF0F4;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.04);
+}
+
+.weekly-timetable h2 {
+    font-size: 20px;
+    margin-bottom: 22px;
+}
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.schedule-table {
+    width: 100%;
+    min-width: 700px;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+.schedule-table thead th {
+    background: #102D4F;
+    color: white;
+    padding: 16px 12px;
+    font-size: 12px;
+}
+
+.schedule-table tbody th {
+    background: #F0F3F7;
+    color: #142B49;
+    padding: 15px;
+    font-size: 13px;
+}
+
+.schedule-table td {
+    padding: 16px 12px;
+    border: 1px solid #EDF0F4;
+    font-size: 12px;
+}
+
+.schedule-table td strong {
+    display: block;
+    color: #142B49;
+    margin-bottom: 7px;
+}
+
+.schedule-table td span {
+    display: block;
+    color: #718096;
+    font-size: 11px;
+}
+
+.schedule-table tbody tr:hover {
+    background: #F8FAFC;
+}
+
+
+/* FREE PERIOD */
+
+.schedule-table .free-period {
+    color: #A67520;
+    background: #FFF8E9;
+    font-size: 12px;
+}
+
+
+/* TIMETABLE REMINDER */
+
+.timetable-note {
+    margin-top: 25px;
+    padding: 22px;
+    background: #102D4F;
+    color: white;
+    border-radius: 12px;
+}
+
+.timetable-note h3 {
+    color: #D9B66F;
+    margin-bottom: 10px;
+}
+
+.timetable-note p {
+    color: #E6EDF5;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+
+/* TABLET */
+
+@media (max-width: 800px) {
+
+    .student-sidebar {
+        width: 200px;
+    }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .student-layout {
+        flex-direction: column;
+    }
+
+    .student-sidebar {
+        width: 100%;
+        min-height: auto;
+        padding: 14px 20px;
+        position: relative;
+        z-index: 50;
+    }
+
+    .sidebar-header {
+        margin-bottom: 0;
+    }
+
+    .sidebar-toggle {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        opacity: 0;
+    }
+
+    .sidebar-toggle-label {
+        display: flex;
+    }
+
+    .sidebar-toggle:checked + .sidebar-header
+    .sidebar-toggle-label span:first-child {
+        transform: translateY(7px) rotate(45deg);
+    }
+
+    .sidebar-toggle:checked + .sidebar-header
+    .sidebar-toggle-label span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .sidebar-toggle:checked + .sidebar-header
+    .sidebar-toggle-label span:last-child {
+        transform: translateY(-7px) rotate(-45deg);
+    }
+
+    .sidebar-links {
+        max-height: 0;
+        overflow: hidden;
+        opacity: 0;
+        transition: max-height 0.4s ease, opacity 0.3s ease;
+    }
+
+    .sidebar-toggle:checked ~ .sidebar-links {
+        max-height: 750px;
+        opacity: 1;
+        margin-top: 18px;
+    }
+
+    .sidebar-links a {
+        padding: 11px 12px;
+        font-size: 14px;
+    }
+
+    .student-content {
+        width: 100%;
+        padding: 22px 16px;
+    }
+
+    .timetable-info {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .timetable-card {
+        padding: 18px;
+    }
+
+    .weekly-timetable {
+        padding: 18px 14px;
+    }
+
+    .table-wrapper {
+        width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .schedule-table {
+        min-width: 700px;
+    }
+
+    .timetable-note {
+        padding: 18px;
+    }
+
+}
+
+/* SMALL PHONES */
+
+@media (max-width: 350px) {
+
+    .student-content {
+        padding: 18px 12px;
+    }
+
+    .timetable-heading h1 {
+        font-size: 21px;
+    }
+
+    .timetable-heading p {
+        font-size: 13px;
+    }
+
+    .timetable-info {
+        gap: 12px;
+    }
+
+    .timetable-card {
+        padding: 16px;
+    }
+
+    .timetable-card h3 {
+        font-size: 17px;
+    }
+
+    .weekly-timetable {
+        padding: 15px 10px;
+    }
+
+    .weekly-timetable h2 {
+        font-size: 17px;
+        margin-bottom: 16px;
+    }
+
+    .schedule-table {
+        min-width: 680px;
+    }
+
+    .timetable-note {
+        padding: 16px;
+    }
+
+    .timetable-note p {
+        font-size: 13px;
+    }
+
+}

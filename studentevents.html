@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Event Calendar | Northbridge</title>
+
+    <link rel="stylesheet" href="studentevents.css">
+    <link rel="stylesheet" href="scroll-animations.css">
+</head>
+
+<body>
+
+<main class="student-layout">
+
+    <!-- SIDEBAR -->
+
+        <aside class="student-sidebar">
+
+    <input type="checkbox" id="sidebar-toggle" class="sidebar-toggle" aria-label="Toggle student menu">
+
+    <div class="sidebar-header">
+        <h3>Student Menu</h3>
+
+        <label for="sidebar-toggle" class="sidebar-toggle-label" aria-label="Toggle student menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+    </div>
+         <nav class="sidebar-links" aria-label="Student portal navigation">
+        <a href="student.html">Dashboard</a>
+        <a href="studentprofile.html">My Profile</a>
+        <a href="studentcourses.html">Courses</a>
+        <a href="studentgrades.html">Grades</a>
+        <a href="studenttimetable.html">Timetable</a>
+        <a href="studentassignments.html">Assignments</a>
+        <a href="studentannouncements.html">Announcements</a>
+        <a href="studentlibrary.html">Digital Library</a>
+        <a href="studentfaculty.html">Faculty Directory</a>
+        <a href="studentevents.html" class="active">Event Calendar</a>
+        <a href="studentsettings.html">Settings</a>
+        <a href="login.html" class="logout">Log Out</a>
+         </nav>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <div class="student-content">
+
+        <div class="events-heading">
+            <h1>Event Calendar</h1>
+            <p>Keep track of academic activities, school events and important dates.</p>
+        </div>
+
+        <!-- CALENDAR -->
+        <section class="calendar-section">
+
+            <div class="calendar-header">
+                <div>
+                    <h2>December 2026</h2>
+                    <p>Academic Session 2026/2027</p>
+                </div>
+
+                <span class="calendar-label">First Semester</span>
+            </div>
+
+            
+<div class="calendar-grid">
+
+    <!-- DAYS OF THE WEEK -->
+    <div class="calendar-day">Sun</div>
+    <div class="calendar-day">Mon</div>
+    <div class="calendar-day">Tue</div>
+    <div class="calendar-day">Wed</div>
+    <div class="calendar-day">Thu</div>
+    <div class="calendar-day">Fri</div>
+    <div class="calendar-day">Sat</div>
+
+    <!-- EMPTY DAYS -->
+    <div class="empty-day"></div>
+    <div class="empty-day"></div>
+
+    <!-- DECEMBER DATES -->
+    <div class="calendar-date">1</div>
+    <div class="calendar-date">2</div>
+    <div class="calendar-date">3</div>
+    <div class="calendar-date">4</div>
+    <div class="calendar-date">5</div>
+    <div class="calendar-date">6</div>
+    <div class="calendar-date">7</div>
+    <div class="calendar-date">8</div>
+    <div class="calendar-date">9</div>
+    <div class="calendar-date">10</div>
+    <div class="calendar-date">11</div>
+
+    <!-- FEATURED EVENT -->
+    <div class="calendar-date featured-day">
+        <span>12 ✦</span>
+        <span class="calendar-event">Cultural Festival</span>
+    </div>
+
+    <div class="calendar-date">13</div>
+    <div class="calendar-date">14</div>
+    <div class="calendar-date">15</div>
+    <div class="calendar-date">16</div>
+    <div class="calendar-date">17</div>
+    <div class="calendar-date">18</div>
+    <div class="calendar-date">19</div>
+    <div class="calendar-date">20</div>
+    <div class="calendar-date">21</div>
+    <div class="calendar-date">22</div>
+    <div class="calendar-date">23</div>
+    <div class="calendar-date">24</div>
+    <div class="calendar-date">25</div>
+    <div class="calendar-date">26</div>
+    <div class="calendar-date">27</div>
+    <div class="calendar-date">28</div>
+    <div class="calendar-date">29</div>
+    <div class="calendar-date">30</div>
+    <div class="calendar-date">31</div>
+
+</div>
+
+            <div class="calendar-legend">
+                <span><i class="academic-dot"></i> Academic</span>
+                <span><i class="event-dot"></i> School Event</span>
+                <span><i class="deadline-dot"></i> Deadline</span>
+            </div>
+
+        </section>
+
+        <!-- UPCOMING EVENTS -->
+        <section class="events-section">
+
+            <div class="events-section-heading">
+                <h2>Upcoming Events</h2>
+                <p>Important activities happening this month.</p>
+            </div>
+
+            <div class="event-list">
+
+                <div class="event-card">
+                    <div class="event-date academic-date">
+                        <span>05</span>
+                        <small>DEC</small>
+                    </div>
+
+                    <div class="event-details">
+                        <span class="event-category academic">Academic</span>
+                        <h3>Course Registration Deadline</h3>
+                        <p>Final day for students to complete course registration.</p>
+                        <small>Academic Office · 9:00 AM</small>
+                    </div>
+                </div>
+
+                <div class="event-card">
+                    <div class="event-date school-date">
+                        <span>12</span>
+                        <small>DEC</small>
+                    </div>
+
+                    <div class="event-details">
+                        <span class="event-category school">School Event</span>
+                        <h3>Annual Cultural Day</h3>
+                        <p>A celebration of culture, creativity and student talent.</p>
+                        <small>Main Campus · 10:00 AM</small>
+                    </div>
+                </div>
+
+                <div class="event-card">
+                    <div class="event-date deadline-date">
+                        <span>15</span>
+                        <small>DEC</small>
+                    </div>
+
+                    <div class="event-details">
+                        <span class="event-category deadline">Deadline</span>
+                        <h3>Assignment Submission</h3>
+                        <p>Final submission date for selected first semester assignments.</p>
+                        <small>Student Portal · 11:59 PM</small>
+                    </div>
+                </div>
+
+                <div class="event-card">
+                    <div class="event-date academic-date">
+                        <span>20</span>
+                        <small>DEC</small>
+                    </div>
+
+                    <div class="event-details">
+                        <span class="event-category academic">Academic</span>
+                        <h3>Revision Week Begins</h3>
+                        <p>Students begin preparations for upcoming examinations.</p>
+                        <small>All Faculties · 8:00 AM</small>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- REMINDER -->
+        <section class="event-reminder">
+            <h2>Stay Prepared!</h2>
+            <p>Check your calendar regularly so you don't miss important academic deadlines and school activities.</p>
+        </section>
+
+    </div>
+    
+
+</main>
+
+</body>
+</html>

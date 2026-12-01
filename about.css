@@ -1,0 +1,324 @@
+/* BASIC RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #F7F8FA;
+    color: #142B49;
+}
+
+/* OUR SCHOOL SECTION */
+.about-hero {
+    min-height: 480px;
+    display: flex;
+    align-items: center;
+    padding: 80px;
+
+    background:
+    linear-gradient(rgba(8, 27, 58, 0.75),
+                    rgba(8, 27, 58, 0.75)),
+    url("about.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.about-content {
+    max-width: 650px;
+    color: white;
+    opacity: 0;
+    animation:reveal 2s ease 0.2s;
+    animation-fill-mode: forwards;
+}
+h1{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+@keyframes reveal{
+    from{
+        opacity: 0;
+        transform: translatex(30px);
+    }
+
+    to{
+        opacity: 1;
+        transform: translatex(0);
+    }
+}
+
+.about-content h1 {
+    font-size: 52px;
+    margin-bottom: 20px;
+}
+
+.about-content p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.about-btn {
+    display: inline-block;
+    background: #c9a44c;
+    color: #10264b;
+    padding: 14px 28px;
+    text-decoration: none;
+    border-radius: 5px;
+     transition: 0.3s ease;
+}
+.about-btn:hover {
+    background: #E8C984;
+    transform: translateY(-2px);
+}
+
+/* OUR SCHOOL */
+.our-school {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    padding: 90px 80px;
+    background: white;
+}
+
+.school-image {
+    flex: 1;
+}
+
+.school-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.school-content {
+    flex: 1;
+
+}
+
+
+.school-content span,
+.history-content span,
+.section-heading span {
+    color: #c9a44c;
+    font-weight: 700;
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+.school-content h2,
+.history-content h2 {
+    color: #10264b;
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+.school-content p,
+.history-content p {
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+/* OUR HISTORY */
+.our-history {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    padding: 90px 80px;
+    background: #f7f8fc;
+}
+
+
+.history-content {
+    flex: 1;
+}
+
+.history-image {
+    flex: 1;
+    
+}
+
+.history-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+    
+}
+
+/* LEADERSHIP */
+.leadership {
+    padding: 90px 80px;
+    background: white;
+}
+
+
+.leadership .section-heading {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 50px;
+}
+
+.leadership .section-heading h2 {
+    font-size: 36px;
+    color: #10264b;
+    margin: 15px 0;
+}
+
+.leadership .section-heading p {
+    color: #666;
+    line-height: 1.8;
+}
+
+.leadership-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.leader-card {
+    width: 280px;
+    background: #f7f8fc;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 25px;
+    transition: 0.3s ease;
+}
+
+.leader-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.leader-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+
+.leader-card h3 {
+    color: #10264b;
+    margin: 20px 10px 8px;
+}
+
+.leader-card p {
+    color: #c9a44c;
+    font-weight: 600;
+}
+
+ /* TABLET */
+ @media (min-width: 601px) and (max-width: 800px) {
+    .about-hero {
+    padding: 55px 6%;
+}
+
+.about-content {
+    max-width: 600px;
+    width: 100%;
+}
+
+.about-content h1 {
+    font-size: 42px;
+}
+}
+/* MOBILE PHONES  */
+
+@media (max-width: 550px) {
+    .about-hero {
+        min-height: 400px;
+        padding: 55px 7%;
+        align-items: center;
+    }
+
+    .about-content {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .about-content h1 {
+        font-size: 30px;
+    }
+
+    .about-content p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .our-school,
+    .our-history {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 25px;
+        padding: 55px 7%;
+    }
+
+    .school-content,
+    .history-content,
+    .school-image,
+    .history-image {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .school-image img,
+    .history-image img {
+        width: 100%;
+        height: 230px;
+        object-fit: cover;
+    }
+
+    .leadership {
+        padding: 55px 7%;
+    }
+
+    .leadership-container {
+        justify-content: center;
+    }
+
+    .leader-card {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .leader-card img {
+        width: 100%;
+        height: 300px;
+        object-fit: contain;
+    }
+
+    html, body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+}
+/* LAPTOP */
+    @media (min-width: 801px) and (max-width: 1100px) {
+    html {
+        overflow-x: hidden;
+    }
+
+    .about-hero {
+        padding: 60px 7%;
+    }
+}
+
+/* DESKTOP */
+@media (min-width: 1101px) {
+    html {
+        overflow-x: hidden;
+    }
+
+    .about-hero {
+        padding: 60px 8%;
+    }
+}
+html {
+    scroll-behavior: smooth;
+}

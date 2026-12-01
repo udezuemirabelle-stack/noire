@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Application Form | Northbridge</title>
+
+    <link rel="stylesheet" href="application.css">
+</head>
+
+<body>
+
+    <main class="application-container">
+
+        <header class="form-heading">
+            <h1>APPLICATION FORM</h1>
+            <p>Northbridge International School</p>
+            <span>Complete the form below to begin your application.</span>
+        </header>
+
+        <form action="#" method="post">
+
+            <!-- PERSONAL INFORMATION -->
+            <section class="form-section">
+
+                <h2>Personal Information</h2>
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="firstname">First Name</label>
+                        <input type="text" id="firstname" name="firstname"
+                        placeholder="Enter your first name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="lastname">Last Name</label>
+                        <input type="text" id="lastname" name="lastname"
+                        placeholder="Enter your last name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email"
+                        placeholder="example@email.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="age">Age</label>
+                        <input type="number" id="age" name="age"
+                        min="14" max="80" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="dob">Date of Birth</label>
+                        <input type="date" id="dob" name="dob" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="state">State of Residence</label>
+                        <select id="state" name="state" required>
+                            <option value="">Select your state</option>
+                            <option value="Anambra">Anambra</option>
+                            <option value="Imo">Imo</option>
+                            <option value="Enugu">Enugu</option>
+                            <option value="Ebonyi">Ebonyi</option>
+                            <option value="Lagos">Lagos</option>
+                            <option value="Abia">Abia</option>
+                            <option value="Kano">Kano</option>
+                            <option value="FCT">FCT Abuja</option>
+                            <option value="Delta">Delta</option>
+                            <option value="Ekiti">Ekiti</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <fieldset class="gender-group">
+                    <legend>Gender</legend>
+
+                    <label>
+                        <input type="radio" name="gender" value="female" required>
+                        Female
+                    </label>
+
+                    <label>
+                        <input type="radio" name="gender" value="male">
+                        Male
+                    </label>
+                </fieldset>
+
+            </section>
+
+            <!-- ACCOUNT INFORMATION -->
+            <section class="form-section">
+
+                <h2>Account Information</h2>
+
+                <div class="form-group">
+                    <label for="password">Create Password</label>
+                    <input type="password" id="password" name="password"
+                    placeholder="Create a password" required>
+                </div>
+
+            </section>
+
+            <!-- ADDITIONAL INFORMATION -->
+            <section class="form-section">
+
+                <h2>Additional Information</h2>
+
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message"
+                    placeholder="Write any additional information here..."></textarea>
+                </div>
+
+            </section>
+
+            <!-- TERMS AND CONDITIONS -->
+            <div class="terms-group">
+                <p>
+                    The information provided will be reviewed by the
+                    admissions office. Please agree to the terms before
+                    proceeding.
+                </p>
+
+                <label>
+                    <input type="checkbox" name="terms" required>
+                    I agree to the terms and conditions.
+                </label>
+            </div>
+
+            <!-- FORM BUTTONS -->
+            <div class="form-buttons">
+                <button type="submit" class="submit-button">Submit Application</button>
+                <button type="reset" class="reset-button">Reset Form</button>
+            </div>
+
+        </form>
+
+    </main>
+
+</body>
+</html>

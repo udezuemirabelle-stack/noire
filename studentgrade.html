@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Northbridge International School</title>
+
+    <link rel="stylesheet" href="studentgrade.css">
+    <link rel="stylesheet" href="scroll-animations.css">
+</head>
+
+<body>
+    <!-- STUDENT DASHBOARD LAYOUT -->
+    <main class="student-layout">
+
+            <!-- SIDEBAR -->
+        <aside class="student-sidebar">
+
+            <input type="checkbox" id="sidebar-toggle" class="sidebar-toggle" aria-label="Toggle student menu">
+
+            <div class="sidebar-header">
+                <h3>Student Menu</h3>
+                <label for="sidebar-toggle" class="sidebar-toggle-label" aria-label="Toggle student menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </label>
+            </div>
+            <nav class="sidebar-links" aria-label="Student portal navigation">
+                <a href="student.html">Dashboard</a>
+                <a href="studentprofile.html">My Profile</a>
+                <a href="studentcourses.html">Courses</a>
+                <a href="studentgrade.html" class="active">Grades</a>
+                <a href="studenttimetable.html">Timetable</a>
+                <a href="studentassignment.html">Assignments</a>
+                <a href="studentannouncement.html">Announcements</a>
+                <a href="studentlibrary.html">Digital Library</a>
+                <a href="studentfaculty.html">Faculty Directory</a>
+                <a href="studentevents.html">Event Calendar</a>
+                <a href="studentsettings.html">Settings</a>
+
+                <a href="login.html" class="logout">Log Out</a>
+            </nav>
+        </aside>
+
+
+<!-- MAIN CONTENT -->
+<div class="student-content">
+
+    <div class="grades-heading">
+        <h1>My Grades</h1>
+        <p>View your academic performance and examination results.</p>
+    </div>
+
+    <!-- ACADEMIC SUMMARY -->
+    <div class="grade-overview">
+
+        <div class="grade-card">
+            <p>Current GPA</p>
+            <h2>3.60</h2>
+            <span>Out of 5.00</span>
+        </div>
+
+        <div class="grade-card">
+            <p>Courses Taken</p>
+            <h2>8</h2>
+            <span>Current session</span>
+        </div>
+
+        <div class="grade-card">
+            <p>Average Score</p>
+            <h2>78%</h2>
+            <span>Current session</span>
+        </div>
+
+    </div>
+
+    <!-- RESULTS TABLE -->
+    <section class="grades-section">
+
+        <h2>Academic Results</h2>
+        <p class="grades-subtitle">2026/2027 Academic Session</p>
+
+        <div class="table-container">
+
+            <table class="grades-table">
+
+                <thead>
+                    <tr>
+                        <th>Course Code</th>
+                        <th>Course Title</th>
+                        <th>Credit Unit</th>
+                        <th>Score</th>
+                        <th>Grade</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>CSC 101</td>
+                        <td>Introduction to Computing</td>
+                        <td>3</td>
+                        <td>85</td>
+                        <td>A</td>
+                        <td><span class="result-pass">Passed</span></td>
+                    </tr>
+
+                    <tr>
+                        <td>CSC 102</td>
+                        <td>Introduction to Programming</td>
+                        <td>3</td>
+                        <td>76</td>
+                        <td>B</td>
+                        <td><span class="result-pass">Passed</span></td>
+                    </tr>
+
+                    <tr>
+                        <td>CSC 103</td>
+                        <td>Web Development</td>
+                        <td>2</td>
+                        <td>68</td>
+                        <td>B</td>
+                        <td><span class="result-pass">Passed</span></td>
+                    </tr>
+
+                    <tr>
+                        <td>CSC 104</td>
+                        <td>Computer Fundamentals</td>
+                        <td>3</td>
+                        <td>58</td>
+                        <td>C</td>
+                        <td><span class="result-pass">Passed</span></td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+</div>
+</main>
+
+</body>
+</html>

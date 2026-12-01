@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Settings | Northbridge</title>
+
+    <link rel="stylesheet" href="studentsettings.css">
+    <link rel="stylesheet" href="scroll-animations.css">
+</head>
+
+<body>
+
+<main class="student-layout">
+
+    <aside class="student-sidebar">
+
+    <input type="checkbox" id="sidebar-toggle" class="sidebar-toggle" aria-label="Toggle student menu">
+
+    <div class="sidebar-header">
+        <h3>Student Menu</h3>
+
+        <label for="sidebar-toggle" class="sidebar-toggle-label" aria-label="Toggle student menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+    </div>
+
+    <nav class="sidebar-links" aria-label="Student portal navigation">
+        <a href="student.html">Dashboard</a>
+        <a href="studentprofile.html">My Profile</a>
+        <a href="studentcourses.html">Courses</a>
+        <a href="studentgrade.html">Grades</a>
+        <a href="studenttimetable.html">Timetable</a>
+        <a href="studentassignment.html">Assignments</a>
+        <a href="studentannouncement.html">Announcements</a>
+        <a href="studentlibrary.html">Digital Library</a>
+        <a href="studentfaculty.html">Faculty Directory</a>
+        <a href="studentevents.html">Event Calendar</a>
+        <a href="studentsettings.html" class="active">Settings</a>
+        <a href="login.html" class="logout">Log Out</a>
+    </nav>
+
+</aside>
+
+    <div class="student-content">
+
+        <div class="settings-heading">
+            <h1>Settings</h1>
+            <p>Manage your account preferences and security.</p>
+        </div>
+
+        <!-- ACCOUNT SETTINGS -->
+        <section class="settings-section">
+
+            <h2>Account Settings</h2>
+
+            <div class="settings-card">
+
+                <div class="setting-item">
+                    <div>
+                        <h3>Email Address</h3>
+                        <p>Manage your registered email address.</p>
+                    </div>
+
+                    <span class="setting-value">student@northbridge.edu</span>
+                </div>
+
+                <div class="setting-item">
+                    <div>
+                        <h3>Username</h3>
+                        <p>Your student portal username.</p>
+                    </div>
+
+                    <span class="setting-value">Student001</span>
+                </div>
+
+                <div class="setting-item">
+                    <div>
+                        <h3>Language</h3>
+                        <p>Choose your preferred language.</p>
+                    </div>
+
+                    <span class="setting-value">English</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- NOTIFICATION SETTINGS -->
+        <section class="settings-section">
+
+            <h2>Notification Preferences</h2>
+
+            <div class="settings-card">
+
+                <div class="setting-item">
+                    <div>
+                        <h3>Assignment Notifications</h3>
+                        <p>Receive updates about assignments and deadlines.</p>
+                    </div>
+
+                    <span class="setting-status enabled">Enabled</span>
+                </div>
+
+                <div class="setting-item">
+                    <div>
+                        <h3>Academic Updates</h3>
+                        <p>Receive updates about grades and results.</p>
+                    </div>
+
+                    <span class="setting-status enabled">Enabled</span>
+                </div>
+
+                <div class="setting-item">
+                    <div>
+                        <h3>School Announcements</h3>
+                        <p>Stay informed about school news and events.</p>
+                    </div>
+
+                    <span class="setting-status enabled">Enabled</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- SECURITY SETTINGS -->
+        <section class="settings-section">
+
+            <h2>Security</h2>
+
+            <div class="settings-card">
+
+                <div class="setting-item">
+                    <div>
+                        <h3>Password</h3>
+                        <p>Keep your account password secure.</p>
+                    </div>
+
+                    <span class="setting-value">Last updated: Recently</span>
+                </div>
+
+                <div class="setting-item">
+                    <div>
+                        <h3>Account Status</h3>
+                        <p>Your student portal account status.</p>
+                    </div>
+
+                    <span class="setting-status enabled">Active</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ACCOUNT ACTION -->
+        <section class="settings-section">
+
+            <h2>Account Actions</h2>
+
+            <div class="settings-card account-action">
+
+                <div>
+                    <h3>Log Out</h3>
+                    <p>Sign out of your student portal account.</p>
+                </div>
+
+                <a href="login.html" class="logout-button">Log Out</a>
+
+            </div>
+
+        </section>
+
+    </div>
+
+</main>
+
+</body>
+</html>
+
+

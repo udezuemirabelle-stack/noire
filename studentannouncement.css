@@ -1,0 +1,369 @@
+
+/* BASIC RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #F5F7FA;
+    color: #142B49;
+}
+
+/* STUDENT LAYOUT */
+
+.student-layout {
+    display: flex;
+    min-height: 100vh;
+    align-items: stretch;
+}
+
+/* SIDEBAR */
+
+.student-sidebar {
+    width: 240px;
+    min-height: 100vh;
+    background: #102D4F;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+.sidebar-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+.sidebar-header h3 {
+    color: #D9B66F;
+    font-size: 20px;
+    margin-bottom: 0;
+}
+
+.sidebar-toggle {
+    display: none;
+}
+
+.sidebar-toggle-label {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    width: 38px;
+    height: 38px;
+    border-radius: 8px;
+    border: 1px solid rgba(217, 182, 111, 0.4);
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.sidebar-toggle-label span {
+    display: block;
+    width: 18px;
+    height: 2px;
+    background: #D9B66F;
+    border-radius: 2px;
+}
+
+.sidebar-links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+}
+
+.sidebar-links a {
+    display: block;
+    width: 100%;
+    text-decoration: none;
+    color: #E6EDF5;
+    padding: 13px 15px;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+.sidebar-links a:hover {
+    background: #D9B66F;
+    color: #102D4F;
+}
+
+.sidebar-links a.active {
+    background: #D9B66F;
+    color: #102D4F;
+}
+
+.sidebar-links .logout {
+    margin-top: auto;
+    color: #D9B66F;
+}
+
+/* MAIN CONTENT */
+
+.student-content {
+    flex: 1;
+    min-width: 0;
+    padding: 35px;
+}
+
+/* ANNOUNCEMENT HEADING */
+
+.announcement-heading {
+    margin-bottom: 30px;
+}
+
+.announcement-heading h1 {
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+.announcement-heading p {
+    color: #718096;
+    line-height: 1.6;
+}
+
+/* ANNOUNCEMENT LIST */
+
+.announcement-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* ANNOUNCEMENT CARDS */
+
+.announcement-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #E3E8EF;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.04);
+}
+
+.announcement-card.important {
+    border-left: 5px solid #D9B66F;
+}
+
+.announcement-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 18px;
+}
+
+.announcement-category {
+    background: #FFF1D2;
+    color: #8A641B;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.announcement-category.general {
+    background: #E6F0FF;
+    color: #24558A;
+}
+
+.announcement-category.event {
+    background: #E8F5EC;
+    color: #287345;
+}
+
+.announcement-date {
+    color: #8995A5;
+    font-size: 13px;
+}
+
+.announcement-card h2 {
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.announcement-card p {
+    color: #657386;
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+.announcement-author {
+    font-size: 13px;
+    font-weight: bold;
+    color: #102D4F;
+}
+
+
+/* TABLET */
+
+@media (max-width: 800px) {
+
+    .student-sidebar {
+        width: 200px;
+    }
+
+    .student-content {
+        padding: 25px 20px;
+    }
+
+    .announcement-card {
+        padding: 22px;
+    }
+
+}
+
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .student-layout {
+        flex-direction: column;
+    }
+
+    .student-sidebar {
+        width: 100%;
+        min-height: auto;
+        padding: 14px 20px;
+        position: relative;
+        z-index: 50;
+    }
+
+    .sidebar-header {
+        margin-bottom: 0;
+    }
+
+    .sidebar-toggle {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        opacity: 0;
+    }
+
+    .sidebar-toggle-label {
+        display: flex;
+    }
+
+    /* HAMBURGER TO CLOSE ICON */
+
+    .sidebar-toggle:checked + .sidebar-header
+    .sidebar-toggle-label span:first-child {
+        transform: translateY(7px) rotate(45deg);
+    }
+
+    .sidebar-toggle:checked + .sidebar-header
+    .sidebar-toggle-label span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .sidebar-toggle:checked + .sidebar-header
+    .sidebar-toggle-label span:last-child {
+        transform: translateY(-7px) rotate(-45deg);
+    }
+
+    /* SIDEBAR DROPDOWN */
+
+    .sidebar-links {
+        max-height: 0;
+        overflow: hidden;
+        opacity: 0;
+        transition: max-height 0.4s ease, opacity 0.3s ease;
+    }
+
+    .sidebar-toggle:checked ~ .sidebar-links {
+        max-height: 750px;
+        opacity: 1;
+        margin-top: 18px;
+    }
+
+    .sidebar-links a {
+        padding: 11px 12px;
+        font-size: 14px;
+    }
+
+    /* MAIN CONTENT */
+
+    .student-content {
+        width: 100%;
+        padding: 22px 16px;
+    }
+
+    .announcement-heading h1 {
+        font-size: 23px;
+    }
+
+    .announcement-heading p {
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+    /* ANNOUNCEMENT CARDS */
+
+    .announcement-list {
+        gap: 15px;
+    }
+
+    .announcement-card {
+        padding: 20px;
+    }
+
+    .announcement-top {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+        margin-bottom: 15px;
+    }
+
+    .announcement-card h2 {
+        font-size: 17px;
+        line-height: 1.4;
+    }
+
+    .announcement-card p {
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+}
+
+
+/* SMALL PHONES */
+
+@media (max-width: 350px) {
+
+    .student-content {
+        padding: 18px 12px;
+    }
+
+    .announcement-heading h1 {
+        font-size: 21px;
+    }
+
+    .announcement-heading p {
+        font-size: 12px;
+    }
+
+    .announcement-card {
+        padding: 16px;
+    }
+
+    .announcement-card h2 {
+        font-size: 16px;
+    }
+
+    .announcement-card p {
+        font-size: 12px;
+    }
+
+    .announcement-date {
+        font-size: 12px;
+    }
+
+}

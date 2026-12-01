@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Northbridge International School</title>
+
+    <link rel="stylesheet" href="courses.css">
+    <link rel="stylesheet" href="navbar.css">
+    <link rel="stylesheet" href="scroll-animations.css">
+</head>
+<body>
+    
+
+
+    <!-- NAVIGATION BAR -->
+    <header class="navbar">
+
+        <a href="home page.html" class="logo">
+            <img src="Northbridge .png"
+             alt="Northbridge International School">
+        </a>
+
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
+
+        <nav class="nav-links" aria-label="Main navigation">
+
+            <a href="home page.html">Home</a>
+
+            <div class="nav-item">
+                <input type="checkbox" id="sub-about" class="subnav-toggle">
+                <div class="nav-link-row">
+                    <a href="about.html">About</a>
+                    <label for="sub-about" class="dropdown-toggle" aria-label="Toggle About submenu">⌄</label>
+                </div>
+
+                <div class="dropdown">
+                    <a href="about.html">Our School</a>
+                    <a href="about.html">Our History</a>
+                    <a href="about.html">Leadership</a>
+                </div>
+            </div>
+
+            <div class="nav-item">
+                <input type="checkbox" id="sub-courses" class="subnav-toggle">
+                <div class="nav-link-row">
+                    <a href="courses.html" class="active">Courses</a>
+                    <label for="sub-courses" class="dropdown-toggle" aria-label="Toggle Courses submenu">⌄</label>
+                </div>
+
+                <div class="dropdown">
+                    <a href="#explore">Explore All Courses</a>
+                    <a href="#faculties">Faculties</a>
+                    <a href="#course-details">Course Details</a>
+                </div>
+            </div>
+
+            <div class="nav-item">
+                <input type="checkbox" id="sub-admissions" class="subnav-toggle">
+                <div class="nav-link-row">
+                    <a href="admissions.html">Admissions</a>
+                    <label for="sub-admissions" class="dropdown-toggle" aria-label="Toggle Admissions submenu">⌄</label>
+                </div>
+
+                <div class="dropdown">
+                    <a href="admissions.html">How to Apply</a>
+                    <a href="admissions.html">Requirements</a>
+                    <a href="admissions.html">Scholarships</a>
+                </div>
+            </div>
+
+            <div class="nav-item">
+                <input type="checkbox" id="sub-campus" class="subnav-toggle">
+                <div class="nav-link-row">
+                    <a href="campus.html">Campus</a>
+                    <label for="sub-campus" class="dropdown-toggle" aria-label="Toggle Campus submenu">⌄</label>
+                </div>
+
+                <div class="dropdown">
+                    <a href="campus.html">Campus Life</a>
+                    <a href="campus.html">Facilities</a>
+                    <a href="campus.html">Events</a>
+                </div>
+            </div>
+
+            <div class="nav-item">
+                <input type="checkbox" id="sub-news" class="subnav-toggle">
+                <div class="nav-link-row">
+                    <a href="news.html">News</a>
+                    <label for="sub-news" class="dropdown-toggle" aria-label="Toggle News submenu">⌄</label>
+                </div>
+
+                <div class="dropdown">
+                    <a href="news.html">Latest News</a>
+                    <a href="news.html">Announcements</a>
+                </div>
+            </div>
+
+            <a href="contact.html">Contact</a>
+
+        </nav>
+
+        <div class="nav-actions">
+            <a href="login.html" class="portal-btn">
+                Student Portal ↗
+            </a>
+            <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+        </div>
+
+    </header>
+        <section class="course-hero" id="top">
+
+    <div class="course-hero-content">
+        <h1>Explore Your Academic Future</h1>
+
+        <p>
+            Discover endless opportunities at Northbridge
+            International University. Explore our academic
+            programmes, develop your potential and take
+            the first step towards achieving your ambitions.
+        </p>
+
+        <a href="#explore" class="btn">Explore Courses</a>
+    </div>
+
+</section>
+<section class="explore-courses" id="explore">
+
+    <div class="section-heading">
+        <h2>Explore Our Academic Programmes</h2>
+
+        <p>
+            Discover a wide range of programmes designed
+            to expand your knowledge, develop practical
+            skills and prepare you for exciting opportunities.
+        </p>
+    </div>
+
+    <div class="course-container">
+
+        <div class="course-card">
+            <h3>Science & Technology</h3>
+            <p>Explore innovation, scientific discovery and modern technology.</p>
+        </div>
+
+        <div class="course-card">
+            <h3>Business & Management</h3>
+            <p>Develop leadership, financial and entrepreneurial skills.</p>
+        </div>
+
+        <div class="course-card">
+            <h3>Arts & Humanities</h3>
+            <p>Discover creativity, culture, language and human expression.</p>
+        </div>
+
+        <div class="course-card">
+            <h3>Social Sciences</h3>
+            <p>Understand society, people and the world around us.</p>
+        </div>
+
+    </div>
+
+</section>
+<section class="faculties" id="faculties">
+
+    <div class="section-heading">
+        <h2>Discover Our Faculties</h2>
+
+        <p>
+            Explore our diverse faculties and discover
+            the academic path that matches your interests
+            and ambitions.
+        </p>
+    </div>
+
+    <div class="faculty-container">
+
+        <div class="faculty-card">
+            <h3>Faculty of Science</h3>
+            <p>Discover scientific knowledge and explore new possibilities.</p>
+        </div>
+
+        <div class="faculty-card">
+            <h3>Faculty of Business and Management</h3>
+            <p>Build leadership, management and entrepreneurial skills.</p>
+        </div>
+
+        <div class="faculty-card">
+            <h3>Faculty of Arts and Humanities</h3>
+            <p>Explore creativity, culture, history and human expression.</p>
+        </div>
+
+        <div class="faculty-card">
+            <h3>Faculty of Engineering and Technology</h3>
+            <p>Develop innovative solutions through engineering and technology.</p>
+        </div>
+
+    </div>
+
+</section>
+<section class="course-details" id="course-details">
+
+    <div class="section-heading">
+        <h2>Find the Right Programme for You</h2>
+
+        <p>
+            Choosing the right academic programme is an
+            important step towards your future. Explore
+            the opportunities available at Northbridge.
+        </p>
+    </div>
+
+    <div class="details-container">
+
+        <div class="details-card">
+            <h3>Programme Duration</h3>
+            <p>
+                Discover the duration and structure
+                of our academic programmes.
+            </p>
+        </div>
+
+        <div class="details-card">
+            <h3>Admission Requirements</h3>
+            <p>
+                Learn about the academic qualifications
+                and requirements for admission.
+            </p>
+        </div>
+
+        <div class="details-card">
+            <h3>Learning Opportunities</h3>
+            <p>
+                Explore opportunities for academic
+                development and practical learning.
+            </p>
+        </div>
+
+    </div>
+
+    <div class="course-cta">
+        <h2>Ready to Begin Your Journey?</h2>
+        <p>Your future starts with the right choice.</p>
+        <a href="admissions.html" class="btn">Apply Now</a>
+    </div>
+
+</section>
+    </body>
+    </html>

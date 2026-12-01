@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Northbridge International School</title>
+
+    <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" href="navbar.css">
+    <link rel="stylesheet" href="scroll-animations.css">
+</head>
+<body>
+    <!-- NAVIGATION BAR -->
+    <header class="navbar">
+        <a href="home page.html" class="logo">
+            <img src="Northbridge .png"
+                 alt="Northbridge International School">
+        </a>
+
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
+
+        <nav class="nav-links" aria-label="Main navigation">
+
+            <a href="home page.html">Home</a>
+
+            <div class="nav-item">
+                <input type="checkbox" id="sub-about" class="subnav-toggle">
+                <div class="nav-link-row">
+                    <a href="about.html">About</a>
+                    <label for="sub-about" class="dropdown-toggle" aria-label="Toggle About submenu">⌄</label>
+                </div>
+
+                <div class="dropdown">
+                    <a href="about.html">Our School</a>
+                    <a href="about.html">Our History</a>
+                    <a href="about.html">Leadership</a>
+                </div>
+            </div>
+
+            <div class="nav-item">
+                <input type="checkbox" id="sub-courses" class="subnav-toggle">
+                <div class="nav-link-row">
+                    <a href="courses.html">Courses</a>
+                    <label for="sub-courses" class="dropdown-toggle" aria-label="Toggle Courses submenu">⌄</label>
+                </div>
+
+                <div class="dropdown">
+                    <a href="courses.html">Explore All Courses</a>
+                    <a href="courses.html">Faculties</a>
+                    <a href="courses.html">Course Details</a>
+                </div>
+            </div>
+
+            <div class="nav-item">
+                <input type="checkbox" id="sub-admissions" class="subnav-toggle">
+                <div class="nav-link-row">
+                    <a href="admissions.html">Admissions</a>
+                    <label for="sub-admissions" class="dropdown-toggle" aria-label="Toggle Admissions submenu">⌄</label>
+                </div>
+
+                <div class="dropdown">
+                    <a href="admissions.html">How to Apply</a>
+                    <a href="admissions.html">Requirements</a>
+                    <a href="admissions.html">Scholarships</a>
+                </div>
+            </div>
+
+            <div class="nav-item">
+                <input type="checkbox" id="sub-campus" class="subnav-toggle">
+                <div class="nav-link-row">
+                    <a href="campus.html">Campus</a>
+                    <label for="sub-campus" class="dropdown-toggle" aria-label="Toggle Campus submenu">⌄</label>
+                </div>
+
+                <div class="dropdown">
+                    <a href="campus.html">Campus Life</a>
+                    <a href="campus.html">Facilities</a>
+                    <a href="campus.html">Events</a>
+                </div>
+            </div>
+
+            <div class="nav-item">
+                <input type="checkbox" id="sub-news" class="subnav-toggle">
+                <div class="nav-link-row">
+                    <a href="news.html">News</a>
+                    <label for="sub-news" class="dropdown-toggle" aria-label="Toggle News submenu">⌄</label>
+                </div>
+
+                <div class="dropdown">
+                    <a href="news.html">Latest News</a>
+                    <a href="news.html">Announcements</a>
+                </div>
+            </div>
+
+            <a href="contact.html" class="active">Contact</a>
+
+        </nav>
+
+        <div class="nav-actions">
+            <a href="login.html" class="portal-btn">
+                Student Portal ↗
+            </a>
+            <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+        </div>
+
+    </header>
+
+    <section class="contact-hero" id="top">
+
+    <div class="contact-hero-content">
+
+        <span>WE ARE HERE TO HELP</span>
+
+        <h1>We'd Love to Hear From You</h1>
+
+        <p>
+            Have questions about admissions, academic programmes
+            or campus life? Get in touch with our team.
+            We are always happy to assist you.
+        </p>
+
+        <a href="#contact-info" class="contact-btn">
+            Contact Us
+        </a>
+
+    </div>
+
+</section>
+<section class="contact-info" id="contact-info">
+
+    <div class="section-heading">
+
+        <span>GET IN TOUCH</span>
+
+        <h2>Contact Information</h2>
+
+        <p>
+            Reach out to us through any of the
+            contact channels below.
+        </p>
+
+    </div>
+
+    <div class="contact-container">
+
+        <div class="contact-card">
+
+            <h3>Our Address</h3>
+
+            <p>
+                Northbridge International School,
+                Lagos, Nigeria.
+            </p>
+
+        </div>
+
+        <div class="contact-card">
+
+            <h3>Phone Number</h3>
+
+            <p>
+                +234 800 000 0000
+            </p>
+
+        </div>
+
+        <div class="contact-card">
+
+            <h3>Email Address</h3>
+
+            <p>
+                info@northbridge.edu
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+<section class="contact-form-section" id="message">
+
+    <div class="section-heading">
+
+        <span>LET'S TALK</span>
+
+        <h2>Send Us a Message</h2>
+
+        <p>
+            Fill in the form below and let us know
+            how we can assist you.
+        </p>
+
+    </div>
+
+    <form class="contact-form">
+
+        <div class="form-group">
+
+            <label for="name">Full Name</label>
+
+            <input type="text" id="name"
+            placeholder="Enter your full name" required>
+
+        </div>
+
+        <div class="form-group">
+
+            <label for="email">Email Address</label>
+
+            <input type="email" id="email"
+            placeholder="Enter your email address" required>
+
+        </div>
+
+        <div class="form-group">
+
+            <label for="subject">Subject</label>
+
+            <input type="text" id="subject"
+            placeholder="What is your enquiry about?">
+
+        </div>
+
+        <div class="form-group">
+
+            <label for="message">Your Message</label>
+
+            <textarea id="message"
+            placeholder="Write your message here..."
+            rows="6" required></textarea>
+
+        </div>
+
+        <button type="submit" class="send-btn">
+            Send Message
+        </button>
+
+    </form>
+
+</section>
+<section class="campus-location" id="location">
+
+    <div class="section-heading">
+
+        <span>VISIT NORTHBRIDGE</span>
+
+        <h2>Find Our Campus</h2>
+
+        <p>
+            We look forward to welcoming you
+            to Northbridge International School.
+        </p>
+
+    </div>
+
+    <div class="location-box">
+
+        <h3>Northbridge International School</h3>
+
+        <p>Lagos, Nigeria</p>
+
+        <a href="#contact-info">
+            Get in Touch
+        </a>
+
+    </div>
+
+</section>
+
+</body>
+</html>

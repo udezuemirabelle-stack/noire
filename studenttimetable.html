@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Northbridge International School</title>
+
+    <link rel="stylesheet" href="studenttimetable.css">
+    <link rel="stylesheet" href="scroll-animations.css">
+</head>
+
+<body>
+    <!-- STUDENT DASHBOARD LAYOUT -->
+    <main class="student-layout">
+
+            <!-- SIDEBAR -->
+        
+<aside class="student-sidebar">
+
+    <input type="checkbox" id="sidebar-toggle" class="sidebar-toggle" aria-label="Toggle student menu">
+
+    <div class="sidebar-header">
+        <h3>Student Menu</h3>
+
+        <label for="sidebar-toggle" class="sidebar-toggle-label" aria-label="Toggle student menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+    </div>
+
+    <nav class="sidebar-links" aria-label="Student portal navigation">
+        <a href="student.html">Dashboard</a>
+        <a href="studentprofile.html">My Profile</a>
+        <a href="studentcourses.html">Courses</a>
+        <a href="studentgrade.html">Grades</a>
+        <a href="studenttimetable.html" class="active">Timetable</a>
+        <a href="studentassignment.html" >Assignments</a>
+        <a href="studentannouncement.html">Announcements</a>
+        <a href="studentlibrary.html">Digital Library</a>
+        <a href="studentfaculty.html">Faculty Directory</a>
+        <a href="studentevents.html">Event Calendar</a>
+        <a href="studentsettings.html">Settings</a>
+        <a href="login.html" class="logout">Log Out</a>
+    </nav>
+
+</aside>
+
+        <!-- MAIN CONTENT -->
+<div class="student-content">
+
+    <div class="timetable-heading">
+        <h1>Class Timetable</h1>
+        <p>View your weekly lecture schedule.</p>
+    </div>
+
+    <!-- TIMETABLE INFORMATION -->
+    <div class="timetable-info">
+
+        <div class="timetable-card">
+            <p>Academic Session</p>
+            <h3>2026/2027</h3>
+        </div>
+
+        <div class="timetable-card">
+            <p>Current Semester</p>
+            <h3>First Semester</h3>
+        </div>
+
+    </div>
+
+    <!-- WEEKLY TIMETABLE -->
+    <section class="weekly-timetable">
+
+        <h2>Weekly Schedule</h2>
+
+        <div class="table-wrapper">
+
+            <table class="schedule-table">
+
+                <thead>
+                    <tr>
+                        <th>Day</th>
+                        <th>8:00 - 10:00</th>
+                        <th>10:00 - 12:00</th>
+                        <th>12:00 - 2:00</th>
+                        <th>2:00 - 4:00</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <th>Monday</th>
+                        <td>
+                            <strong>CSC 101</strong>
+                            <span>Computer Lab 1</span>
+                        </td>
+                        <td>
+                            <strong>MTH 101</strong>
+                            <span>Lecture Hall A</span>
+                        </td>
+                        <td class="free-period">Free Period</td>
+                        <td>
+                            <strong>GST 101</strong>
+                            <span>Lecture Hall B</span>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <th>Tuesday</th>
+                        <td>
+                            <strong>CSC 102</strong>
+                            <span>Computer Lab 2</span>
+                        </td>
+                        <td class="free-period">Free Period</td>
+                        <td>
+                            <strong>PHY 101</strong>
+                            <span>Science Block</span>
+                        </td>
+                        <td>
+                            <strong>CSC 103</strong>
+                            <span>Computer Lab 1</span>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <th>Wednesday</th>
+                        <td>
+                            <strong>ENG 101</strong>
+                            <span>Lecture Hall A</span>
+                        </td>
+                        <td>
+                            <strong>CSC 101</strong>
+                            <span>Computer Lab 2</span>
+                        </td>
+                        <td class="free-period">Free Period</td>
+                        <td class="free-period">Free Period</td>
+                    </tr>
+
+                    <tr>
+                        <th>Thursday</th>
+                        <td>
+                            <strong>MTH 101</strong>
+                            <span>Lecture Hall B</span>
+                        </td>
+                        <td>
+                            <strong>CSC 103</strong>
+                            <span>Computer Lab 1</span>
+                        </td>
+                        <td>
+                            <strong>GST 101</strong>
+                            <span>Lecture Hall A</span>
+                        </td>
+                        <td class="free-period">Free Period</td>
+                    </tr>
+
+                    <tr>
+                        <th>Friday</th>
+                        <td>
+                            <strong>PHY 101</strong>
+                            <span>Science Block</span>
+                        </td>
+                        <td>
+                            <strong>CSC 102</strong>
+                            <span>Computer Lab 2</span>
+                        </td>
+                        <td class="free-period">Free Period</td>
+                        <td>
+                            <strong>ENG 101</strong>
+                            <span>Lecture Hall B</span>
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+    <!-- TIMETABLE NOTE -->
+    <div class="timetable-note">
+        <h3>Important Reminder</h3>
+        <p>Please arrive early for your lectures and check for timetable updates regularly.</p>
+    </div>
+
+</div>
+
+</main>
+
+</body>
+</html>
+
+

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Northbridge International School</title>
+
+    <link rel="stylesheet" href="studentcourses.css">
+    <link rel="stylesheet" href="scroll-animations.css">
+</head>
+
+<body>
+    <!-- STUDENT DASHBOARD LAYOUT -->
+    <main class="student-layout">
+
+            <!-- SIDEBAR -->
+        <aside class="student-sidebar">
+
+            <input type="checkbox" id="sidebar-toggle" class="sidebar-toggle" aria-label="Toggle student menu">
+
+            <div class="sidebar-header">
+                <h3>Student Menu</h3>
+                <label for="sidebar-toggle" class="sidebar-toggle-label" aria-label="Toggle student menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </label>
+            </div>
+
+            <nav class="sidebar-links"aria-label="Student portal navigation" >
+                <a href="student.html">Dashboard</a>
+                <a href="studentprofile.html">My Profile</a>
+                <a href="studentcourses.html" class="active">Courses</a>
+                <a href="studentgrade.html">Grades</a>
+                <a href="studenttimetable.html">Timetable</a>
+                <a href="studentassignment.html">Assignments</a>
+                <a href="studentannouncement.html">Announcements</a>
+                <a href="studentlibrary.html">Digital Library</a>
+                <a href="studentfaculty.html">Faculty Directory</a>
+                <a href="studentevents.html">Event Calendar</a>
+                <a href="studentsettings.html">Settings</a>
+
+                <a href="login.html" class="logout">Log Out</a>
+            </nav>
+        </aside>
+<!-- MAIN CONTENT -->
+<div class="student-content">
+
+    <div class="courses-heading">
+        <h1>My Courses</h1>
+        <p>View and manage your enrolled courses.</p>
+    </div>
+
+    <!-- COURSE OVERVIEW -->
+    <div class="course-overview">
+
+        <div class="course-stat">
+            <p>Total Courses</p>
+            <h2>8</h2>
+        </div>
+
+        <div class="course-stat">
+            <p>Completed Courses</p>
+            <h2>5</h2>
+        </div>
+
+        <div class="course-stat">
+            <p>Ongoing Courses</p>
+            <h2>3</h2>
+        </div>
+
+    </div>
+
+    <!-- ENROLLED COURSES -->
+    <section class="course-list">
+
+        <h2>Enrolled Courses</h2>
+
+        <div class="course-grid">
+
+            <div class="course-card">
+                <span>CSC 101</span>
+                <h3>Introduction to Computing</h3>
+                <p>Department of Computer Science</p>
+                <div class="course-status">Completed</div>
+            </div>
+
+            <div class="course-card">
+                <span>CSC 102</span>
+                <h3>Introduction to Programming</h3>
+                <p>Department of Computer Science</p>
+                <div class="course-status ongoing">In Progress</div>
+            </div>
+
+            <div class="course-card">
+                <span>CSC 103</span>
+                <h3>Web Development</h3>
+                <p>Department of Computer Science</p>
+                <div class="course-status ongoing">In Progress</div>
+            </div>
+
+            <div class="course-card">
+                <span>CSC 104</span>
+                <h3>Computer Fundamentals</h3>
+                <p>Department of Computer Science</p>
+                <div class="course-status">Completed</div>
+            </div>
+
+        </div>
+
+    </section>
+
+</div>
+ </main>
+</body>
+</html>

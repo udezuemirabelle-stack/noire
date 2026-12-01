@@ -1,0 +1,488 @@
+/* BASIC RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* CONTACT HERO */
+.contact-hero {
+    min-height: 480px;
+    display: flex;
+    align-items: center;
+    padding: 80px;
+
+    background:
+    linear-gradient(
+        rgba(8, 27, 58, 0.78),
+        rgba(8, 27, 58, 0.78)
+    ),
+    url("nortbrigde.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.contact-hero-content {
+    max-width: 700px;
+    color: white;
+    opacity: 0;
+    animation:reveal 2s ease 0.2s;
+    animation-fill-mode: forwards;
+}
+
+
+@keyframes reveal{
+    from{
+        opacity: 0;
+        transform: translatex(30px);
+    }
+
+    to{
+        opacity: 1;
+        transform: translatex(0);
+    }
+}
+
+.contact-hero-content span {
+    color: #c9a44c;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+
+.contact-hero-content h1 {
+    font-size: 50px;
+    margin: 20px 0;
+}
+
+.contact-hero-content p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.contact-btn {
+    display: inline-block;
+    padding: 15px 30px;
+    background: #c9a44c;
+    color: #10264b;
+    text-decoration: none;
+    border-radius: 5px;
+}
+.contact-btn:hover {
+    background: #E8C984;
+    transform: translateY(-2px);
+}
+/* SECTION-HEADING */
+.section-heading {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 50px;
+}
+.section-heading h2 {
+    font-size: 35px;
+    color: #10264b;
+    margin-bottom: 15px;
+}
+
+.section-heading p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #666;
+}
+
+/* CONTACT INFORMATION */
+.contact-info {
+    padding: 90px 80px;
+    background: white;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.contact-card {
+    flex: 1;
+    padding: 35px 25px;
+    background: #f7f8fc;
+    border-radius: 10px;
+    text-align: center;
+    border-bottom: 3px solid #c9a44c;
+    transition: 0.3s ease;
+}
+
+.contact-card:hover {
+    transform: translateY(-8px);
+}
+
+.contact-card h3 {
+    color: #10264b;
+    margin-bottom: 15px;
+}
+
+.contact-card p {
+    color: #666;
+    line-height: 1.7;
+}
+
+/* CONTACT FORM */
+.contact-form-section {
+    padding: 90px 80px;
+    background: #f7f8fc;
+}
+
+.contact-form {
+    max-width: 750px;
+    margin: auto;
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    display: block;
+    color: #10264b;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 15px;
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #c9a44c;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.send-btn {
+    padding: 15px 30px;
+    background: #10264b;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.send-btn:hover {
+    background: #c9a44c;
+    color: #10264b;
+}
+/* CAMPUS LOCATION */
+.campus-location {
+    padding: 90px 80px;
+    background: white;
+}
+
+.location-box {
+    max-width: 900px;
+    margin: auto;
+    padding: 70px 30px;
+    text-align: center;
+    background: #10264b;
+    color: white;
+    border-radius: 12px;
+}
+
+.location-box h3 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.location-box p {
+    margin-bottom: 25px;
+    color: #ddd;
+}
+
+.location-box a {
+    display: inline-block;
+    padding: 13px 25px;
+    background: #c9a44c;
+    color: #10264b;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 600;
+}
+
+
+/* SMALL PHONES - 320px */
+@media (max-width: 360px) {
+
+    /* CONTACT HERO */
+    .contact-hero {
+        min-height: 420px;
+        padding: 45px 20px;
+    }
+
+    .contact-hero-content {
+        width: 100%;
+        max-width: 100%;
+        text-align: left;
+    }
+
+    .contact-hero-content span {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+    .contact-hero-content h1 {
+        font-size: 32px;
+        line-height: 1.2;
+        margin: 18px 0;
+    }
+
+    .contact-hero-content p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    /* SECTION HEADINGS */
+    .section-heading {
+        width: 100%;
+        max-width: 100%;
+        margin-bottom: 30px;
+        text-align: center;
+    }
+
+    .section-heading span {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+    .section-heading h2 {
+        font-size: 26px;
+        line-height: 1.3;
+    }
+
+    .section-heading p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    /* CONTACT INFORMATION */
+    .contact-info {
+        padding: 55px 20px;
+    }
+
+    .contact-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .contact-card {
+        width: 100%;
+        flex: none;
+        padding: 30px 20px;
+    }
+
+    .contact-card h3 {
+        font-size: 18px;
+    }
+
+    .contact-card p {
+        font-size: 14px;
+        overflow-wrap: break-word;
+    }
+
+    /* CONTACT FORM */
+    .contact-form-section {
+        padding: 55px 20px;
+    }
+
+    .contact-form {
+        width: 100%;
+        max-width: 100%;
+        padding: 22px 18px;
+    }
+
+    .form-group label {
+        font-size: 14px;
+    }
+
+    .form-group input,
+    .form-group textarea {
+        width: 100%;
+        padding: 12px;
+        font-size: 14px;
+    }
+
+    .send-btn {
+        width: 100%;
+        padding: 14px;
+    }
+
+    /* CAMPUS LOCATION */
+    .campus-location {
+        padding: 55px 20px;
+    }
+
+    .location-box {
+        width: 100%;
+        padding: 45px 20px;
+    }
+
+    .location-box h3 {
+        font-size: 22px;
+        line-height: 1.3;
+    }
+
+    .location-box p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+}
+
+
+/* STANDARD PHONE - 375px */
+@media (min-width: 361px) and (max-width: 550px) {
+
+    /* CONTACT HERO */
+    .contact-hero {
+        min-height: 450px;
+        padding: 55px 25px;
+    }
+
+    .contact-hero-content {
+        width: 100%;
+        max-width: 100%;
+        text-align: left;
+    }
+
+    .contact-hero-content span {
+        font-size: 12px;
+        letter-spacing: 2px;
+    }
+
+    .contact-hero-content h1 {
+        font-size: 36px;
+        line-height: 1.2;
+    }
+
+    .contact-hero-content p {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    /* SECTION HEADINGS */
+    .section-heading {
+        width: 100%;
+        max-width: 100%;
+        margin-bottom: 35px;
+        text-align: center;
+    }
+
+    .section-heading h2 {
+        font-size: 29px;
+        line-height: 1.3;
+    }
+
+    .section-heading p {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    /* CONTACT INFORMATION */
+    .contact-info {
+        padding: 65px 25px;
+    }
+
+    .contact-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 22px;
+    }
+
+    .contact-card {
+        width: 100%;
+        flex: none;
+        padding: 32px 25px;
+    }
+
+    .contact-card h3 {
+        font-size: 19px;
+    }
+
+    .contact-card p {
+        font-size: 15px;
+        line-height: 1.7;
+        overflow-wrap: break-word;
+    }
+
+    /* CONTACT FORM */
+    .contact-form-section {
+        padding: 65px 25px;
+    }
+
+    .contact-form {
+        width: 100%;
+        max-width: 100%;
+        padding: 28px 22px;
+    }
+
+    .form-group label {
+        font-size: 15px;
+    }
+
+    .form-group input,
+    .form-group textarea {
+        width: 100%;
+        padding: 13px;
+        font-size: 15px;
+    }
+
+    .send-btn {
+        width: 100%;
+        padding: 15px;
+    }
+
+    /* CAMPUS LOCATION */
+    .campus-location {
+        padding: 65px 25px;
+    }
+
+    .location-box {
+        width: 100%;
+        padding: 50px 25px;
+    }
+
+    .location-box h3 {
+        font-size: 24px;
+        line-height: 1.3;
+    }
+
+    .location-box p {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+}
+
+
+/* HTML */
+html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+html{
+    scroll-behavior: smooth;
+}

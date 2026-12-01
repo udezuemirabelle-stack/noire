@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Northbridge International School</title>
+
+    <link rel="stylesheet" href="student.css">
+    <link rel="stylesheet" href="scroll-animations.css">
+</head>
+
+<body>
+    <!-- STUDENT DASHBOARD LAYOUT -->
+    <main class="student-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="student-sidebar">
+        <input type="checkbox" id="sidebar-toggle" class="sidebar-toggle" aria-label="Toggle student menu">
+
+            <div class="sidebar-header">
+                <h3>Student Menu</h3>
+                <label for="sidebar-toggle" class="sidebar-toggle-label" aria-label="Toggle student menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </label>
+            </div>
+        <nav class="sidebar-links"aria-label="Student portal navigation">
+            <a href="student.html" class="active">Dashboard</a>
+            <a href="studentprofile.html">My Profile</a>
+            <a href="studentcourses.html">Courses</a>
+            <a href="studentgrade.html">Grades</a>
+            <a href="studenttimetable.html">Timetable</a>
+            <a href="studentassignment.html">Assignments</a>
+            <a href="studentannouncement.html">Announcements</a>
+            <a href="studentlibrary.html">Digital Library</a>
+            <a href="studentfaculty.html">Faculty Directory</a>
+            <a href="studentevents.html">Event Calendar</a>
+            <a href="studentsettings.html">Settings</a>
+
+            <a href="login.html" class="logout" >Log Out</a>
+        </nav>
+    </aside>
+
+    <!-- MAIN DASHBOARD CONTENT -->
+    <section class="Dashboard" id="dashboard">
+
+        <div class="student-content">
+
+            <!-- TOP HEADER -->
+            <header class="dashboard-header">
+                <div>
+                    <h2 class="welcome-title">Welcome, Bella!</h2>
+                    <p>Your student dashboard</p>
+                </div>
+
+                <div class="student-profile">
+                    <span>B</span>
+                    <p>Bella</p>
+                </div>
+            </header>
+
+            <!-- WELCOME MESSAGE -->
+            <div class="welcome-message">
+                <h3>Good Morning!</h3>
+                <p>Here's what's happening with your academic journey.</p>
+            </div>
+
+            <!-- OVERVIEW CARDS -->
+            <div class="cards">
+
+                <div class="stat-card">
+                    <p>GPA</p>
+                    <h2>3.6</h2>
+                </div>
+
+                <div class="stat-card">
+                    <p>Completed Courses</p>
+                    <h2>5/8</h2>
+                </div>
+
+                <div class="stat-card">
+                    <p>Attendance</p>
+                    <h2>94%</h2>
+                </div>
+
+            </div>
+
+            <!-- DASHBOARD PANELS -->
+            <div class="dashboard-panels">
+
+                <!-- LEFT COLUMN -->
+                <div class="dashboard-left">
+
+                    <div class="progress-card">
+                        <h3>Academic Progress</h3>
+                        <p>5 of 8 courses completed</p>
+
+                        <h2>62%</h2>
+
+                        <div class="progress-bar">
+                            <div class="progress-fill"></div>
+                        </div>
+                    </div>
+
+                    <div class="assignment-card" id="assignments">
+
+                        <h3>Upcoming Assignments</h3>
+
+                        <div class="assignments">
+                            <p>Web Development Project</p>
+                            <span>Programming</span>
+                        </div>
+
+                        <div class="assignments">
+                            <p>Database System Report</p>
+                            <span>Overview</span>
+                        </div>
+
+                        <div class="assignments">
+                            <p>Design Web</p>
+                            <span>General</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- RIGHT COLUMN -->
+                <div class="dashboard-right">
+
+                    <div class="announcement-card" id="announcements">
+
+                        <h3>Recent Announcements</h3>
+
+                        <p>Midterm Schedule</p>
+                        <p>Library Hours Update</p>
+                        <p>Course File Update</p>
+
+                    </div>
+
+                    <div class="motivation-card">
+                        <p>Your potential is limitless.</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>

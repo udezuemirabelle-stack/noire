@@ -1,0 +1,164 @@
+/* SHARED ON-SCROLL ANIMATIONS (NO JS) */
+@media (prefers-reduced-motion: no-preference) {
+    @supports (animation-timeline: view()) {
+        @keyframes nb-scroll-fade-up {
+            from {
+                opacity: 0;
+                translate: 0 32px;
+            }
+            to {
+                opacity: 1;
+                translate: 0 0;
+            }
+        }
+
+        @keyframes nb-scroll-card-in {
+            from {
+                opacity: 0;
+                translate: 0 38px;
+                scale: 0.96;
+            }
+            to {
+                opacity: 1;
+                translate: 0 0;
+                scale: 1;
+            }
+        }
+
+        @keyframes nb-scroll-media-in {
+            from {
+                opacity: 0;
+                scale: 0.94;
+            }
+            to {
+                opacity: 1;
+                scale: 1;
+            }
+        }
+
+        /* HEADINGS, SHORT BLOCKS & CTAS (FINISH BEFORE ENTRY 100% SO BOTTOM ELEMENTS COMPLETE AT MAX SCROLL) */
+        .section-heading,
+        .announcements-heading .news-link,
+        .programs-action,
+        .cta-content,
+        .course-cta,
+        .faculty-search,
+        .faculty-section-heading,
+        .welcome-message {
+            animation: nb-scroll-fade-up linear both;
+            animation-timeline: view();
+            animation-range: entry 0% entry 65%;
+        }
+
+        /* TALL CONTENT BLOCKS & FORMS */
+        .school-content,
+        .history-content,
+        .scholarship-content,
+        .contact-form,
+        .location-box {
+            animation: nb-scroll-fade-up linear both;
+            animation-timeline: view();
+            animation-range: entry 0% entry 45%;
+        }
+
+        /* IMAGES & MEDIA */
+        .school-image,
+        .history-image {
+            animation: nb-scroll-media-in linear both;
+            animation-timeline: view();
+            animation-range: entry 0% entry 55%;
+        }
+
+        /* CARDS, STATS & LIST ITEMS (USES `translate`/`scale` SO HOVER `transform` STILL WORKS) */
+        .stat-item,
+        .program-card,
+        .testimonial-card,
+        .news-card,
+        .leader-card,
+        .course-card,
+        .faculty-card,
+        .details-card,
+        .apply-card,
+        .requirement-card,
+        .scholarship-types > div,
+        .life-card,
+        .facility-card,
+        .event-card,
+        .announcement-item,
+        .contact-card,
+        .stat-card,
+        .progress-card,
+        .assignment-card,
+        .announcement-card,
+        .motivation-card,
+        .assignment-item,
+        .grade-card,
+        .book-card,
+        .category-card,
+        .timetable-card,
+        .profile-card,
+        .settings-card,
+        .setting-item {
+            animation: nb-scroll-card-in linear both;
+            animation-timeline: view();
+            animation-range: entry 0% entry 70%;
+        }
+
+        /* SUBTLE STAGGER FOR MULTI-COLUMN ROWS ON TABLET & DESKTOP */
+        @media (min-width: 601px) {
+            .stat-item:nth-child(2),
+            .program-card:nth-child(2),
+            .testimonial-card:nth-child(2),
+            .news-card:nth-child(2),
+            .leader-card:nth-child(2),
+            .course-card:nth-child(2),
+            .faculty-card:nth-child(2),
+            .details-card:nth-child(2),
+            .apply-card:nth-child(2),
+            .requirement-card:nth-child(2),
+            .scholarship-types > div:nth-child(2),
+            .life-card:nth-child(2),
+            .facility-card:nth-child(2),
+            .event-card:nth-child(2),
+            .contact-card:nth-child(2),
+            .stat-card:nth-child(2),
+            .grade-card:nth-child(2),
+            .book-card:nth-child(2),
+            .category-card:nth-child(2) {
+                animation-range: entry 5% entry 75%;
+            }
+
+            .stat-item:nth-child(3),
+            .program-card:nth-child(3),
+            .testimonial-card:nth-child(3),
+            .news-card:nth-child(3),
+            .leader-card:nth-child(3),
+            .course-card:nth-child(3),
+            .faculty-card:nth-child(3),
+            .details-card:nth-child(3),
+            .apply-card:nth-child(3),
+            .requirement-card:nth-child(3),
+            .life-card:nth-child(3),
+            .facility-card:nth-child(3),
+            .event-card:nth-child(3),
+            .contact-card:nth-child(3),
+            .stat-card:nth-child(3),
+            .grade-card:nth-child(3),
+            .book-card:nth-child(3),
+            .category-card:nth-child(3) {
+                animation-range: entry 10% entry 80%;
+            }
+
+            .stat-item:nth-child(4),
+            .course-card:nth-child(4),
+            .faculty-card:nth-child(4),
+            .apply-card:nth-child(4),
+            .requirement-card:nth-child(4),
+            .facility-card:nth-child(4),
+            .book-card:nth-child(4),
+            .category-card:nth-child(4) {
+                animation-range: entry 15% entry 85%;
+            }
+        }
+    }
+}

@@ -1,0 +1,345 @@
+/* BASIC RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #F7F8FA;
+    color: #142B49;
+}
+/* HERO CSS */
+.admission-hero {
+    min-height: 480px;
+    display: flex;
+    align-items: center;
+    padding: 80px;
+
+    background:
+    linear-gradient(rgba(8, 27, 58, 0.75),
+                    rgba(8, 27, 58, 0.75)),
+    url("admissions.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.admission-content {
+    max-width: 650px;
+    color: white;
+    opacity: 0;
+    animation:reveal 2s ease 0.2s;
+    animation-fill-mode: forwards;
+}
+
+
+@keyframes reveal{
+    from{
+        opacity: 0;
+        transform: translatex(30px);
+    }
+
+    to{
+        opacity: 1;
+        transform: translatex(0);
+    }
+}
+
+.admission-content h1 {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.admission-content p {
+    line-height: 1.8;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.admission-btn {
+    display: inline-block;
+    padding: 14px 28px;
+    background: #c9a44c;
+    color: #10264b;
+    text-decoration: none;
+    border-radius: 5px;
+}
+.admission-btn:hover {
+    background: #E8C984;
+    animation:btn 2s ease 0.2s ;
+    transform: translateY(-2px);
+}
+
+/* HOW TO APPLY CSS */
+.how-to-apply {
+    padding: 90px 80px;
+    background: white;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 50px;
+}
+
+.section-heading h2 {
+    font-size: 36px;
+    color: #10264b;
+    margin: 15px 0;
+}
+
+.section-heading p {
+    color: #666;
+    line-height: 1.8;
+}
+
+.section-heading span {
+    color: #c9a44c;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.apply-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.apply-card {
+    width: 220px;
+    padding: 30px;
+    background: #f7f8fc;
+    border-radius: 10px;
+    border-bottom: 4px solid #c9a44c;
+}
+
+.apply-card span {
+    font-size: 30px;
+    font-weight: 700;
+    color: #c9a44c;
+}
+
+.apply-card h3 {
+    color: #10264b;
+    margin: 15px 0;
+}
+
+.apply-card p {
+    color: #666;
+    line-height: 1.7;
+}
+/* REQUIREMENT */
+.requirements {
+    padding: 90px 80px;
+    background: #f7f8fc;
+}
+
+.requirement-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.requirement-card {
+    width: 220px;
+    padding: 30px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.requirement-card h3 {
+    color: #10264b;
+    margin-bottom: 15px;
+}
+
+.requirement-card p {
+    color: #666;
+    line-height: 1.7;
+}
+/* SCHOLARSHIP OPPORTUINITIES */
+.scholarships {
+    padding: 90px 80px;
+    background: white;
+}
+
+.scholarship-content {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+}
+
+.scholarship-content span {
+    color: #c9a44c;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.scholarship-content h2 {
+    color: #10264b;
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+.scholarship-content p {
+    color: #666;
+    line-height: 1.8;
+}
+
+.scholarship-types {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 40px;
+    text-align: left;
+}
+
+.scholarship-types div {
+    flex: 1;
+    padding: 30px;
+    background: #f7f8fc;
+    border-radius: 10px;
+    border-left: 4px solid #c9a44c;
+}
+
+.scholarship-types h3 {
+    color: #10264b;
+    margin-bottom: 15px;
+}
+html {
+    scroll-behavior: smooth;
+}
+/* SMALL PHONES - 320px */
+@media (max-width: 360px) {
+
+    /* HERO */
+    .admission-hero {
+        min-height: 420px;
+        padding: 50px 20px;
+    }
+
+    .admission-content {
+        width: 100%;
+        max-width: 100%;
+        text-align: left;
+    }
+
+    .admission-content h1 {
+        font-size: 31px;
+        line-height: 1.2;
+    }
+
+    .admission-content p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    /* SECTION SPACING */
+    .how-to-apply,
+    .requirements,
+    .scholarships {
+        padding: 55px 20px;
+    }
+
+    .section-heading {
+        width: 100%;
+        margin-bottom: 30px;
+    }
+
+    .section-heading h2,
+    .scholarship-content h2 {
+        font-size: 26px;
+        line-height: 1.3;
+    }
+
+    .section-heading p,
+    .scholarship-content p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    /* APPLICATION AND REQUIREMENT CARDS */
+    .apply-container,
+    .requirement-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .apply-card,
+    .requirement-card {
+        width: 100%;
+        max-width: 280px;
+        padding: 25px 22px;
+    }
+
+    /* SCHOLARSHIP CARDS */
+    .scholarship-types {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .scholarship-types div {
+        width: 100%;
+        padding: 25px 22px;
+    }
+}
+
+/* 375px - STANDARD MOBILE */
+@media (min-width: 361px) and (max-width: 550px) {
+
+    /* HERO SECTION */
+    .admission-hero {
+        padding: 55px 25px;
+    }
+
+    .admission-content {
+        width: 100%;
+        max-width: 100%;
+        text-align: left;
+    }
+
+    .admission-content h1 {
+        font-size: 34px;
+        line-height: 1.25;
+    }
+
+    .admission-content p {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    /* SCHOLARSHIP SECTION */
+    .scholarships {
+        padding: 60px 25px;
+    }
+
+    .scholarship-content {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .scholarship-types {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .scholarship-types div {
+        width: 100%;
+        padding: 28px 25px;
+    }
+}
+/* HTML */
+html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+html {
+    scroll-behavior: smooth;
+    
+}

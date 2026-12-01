@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Digital Library | Northbridge</title>
+
+    <link rel="stylesheet" href="studentlibrary.css">
+    <link rel="stylesheet" href="scroll-animations.css">
+</head>
+
+<body>
+
+<main class="student-layout">
+
+    <!-- SIDEBAR -->
+    
+<aside class="student-sidebar">
+
+    <input type="checkbox" id="sidebar-toggle" class="sidebar-toggle" aria-label="Toggle student menu">
+
+    <div class="sidebar-header">
+        <h3>Student Menu</h3>
+
+        <label for="sidebar-toggle" class="sidebar-toggle-label" aria-label="Toggle student menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+    </div>
+
+    <nav class="sidebar-links" aria-label="Student portal navigation">
+        <a href="student.html">Dashboard</a>
+        <a href="studentprofile.html">My Profile</a>
+        <a href="studentcourses.html">Courses</a>
+        <a href="studentgrade.html">Grades</a>
+        <a href="studenttimetable.html">Timetable</a>
+        <a href="studentassignment.html">Assignments</a>
+        <a href="studentannouncement.html">Announcements</a>
+        <a href="studentlibrary.html" class="active">Digital Library</a>
+        <a href="studentfaculty.html">Faculty Directory</a>
+        <a href="studentevents.html">Event Calendar</a>
+        <a href="studentsettings.html">Settings</a>
+        <a href="login.html" class="logout">Log Out</a>
+    </nav>
+
+</aside>
+
+
+    <!-- MAIN CONTENT -->
+    <div class="student-content">
+
+        <div class="library-heading">
+            <h1>Digital Library</h1>
+            <p>Explore books, academic resources and learning materials.</p>
+        </div>
+
+        <!-- SEARCH SECTION -->
+        <section class="library-search">
+            <div>
+                <h2>Discover. Learn. Grow.</h2>
+                <p>Find resources to support your academic journey.</p>
+            </div>
+
+            <input type="search" placeholder="Search books, authors or subjects...">
+        </section>
+
+        <!-- CATEGORIES -->
+        <section class="library-section">
+
+            <h2>Explore Categories</h2>
+
+            <div class="category-grid">
+
+                <div class="category-card">
+                    <div class="category-icon">💻</div>
+                    <h3>Technology</h3>
+                    <p>Programming, computing and IT resources.</p>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-icon">🔬</div>
+                    <h3>Science</h3>
+                    <p>Explore scientific knowledge and discoveries.</p>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-icon">📐</div>
+                    <h3>Mathematics</h3>
+                    <p>Mathematical concepts and study materials.</p>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-icon">📖</div>
+                    <h3>Literature</h3>
+                    <p>Novels, language and reading materials.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- RECOMMENDED BOOKS -->
+        <section class="library-section">
+
+            <div class="section-heading">
+                <h2>Recommended Resources</h2>
+                <p>Popular learning materials for students.</p>
+            </div>
+
+            <div class="book-grid">
+
+                <div class="book-card">
+                    <div class="book-cover cover-blue">
+                        <span>01</span>
+                        <h3>Introduction to Computing</h3>
+                        <p>COMPUTER SCIENCE</p>
+                    </div>
+
+                    <div class="book-info">
+                        <h3>Introduction to Computing</h3>
+                        <p>Computer Science</p>
+                        <span class="resource-type">E-Book</span>
+                    </div>
+                </div>
+
+                <div class="book-card">
+                    <div class="book-cover cover-gold">
+                        <span>02</span>
+                        <h3>Fundamentals of Mathematics</h3>
+                        <p>MATHEMATICS</p>
+                    </div>
+
+                    <div class="book-info">
+                        <h3>Fundamentals of Mathematics</h3>
+                        <p>Mathematics</p>
+                        <span class="resource-type">Study Material</span>
+                    </div>
+                </div>
+
+                <div class="book-card">
+                    <div class="book-cover cover-green">
+                        <span>03</span>
+                        <h3>Principles of Science</h3>
+                        <p>GENERAL SCIENCE</p>
+                    </div>
+
+                    <div class="book-info">
+                        <h3>Principles of Science</h3>
+                        <p>Science</p>
+                        <span class="resource-type">E-Book</span>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- RECENTLY ADDED -->
+        <section class="library-section">
+
+            <h2>Recently Added</h2>
+
+            <div class="recent-resource">
+
+                <div class="resource-icon">📄</div>
+
+                <div class="resource-details">
+                    <h3>HTML and CSS Beginner's Guide</h3>
+                    <p>Web Development · PDF Resource</p>
+                </div>
+
+                <span class="resource-date">Added 25 Nov 2026</span>
+
+            </div>
+
+            <div class="recent-resource">
+
+                <div class="resource-icon">📘</div>
+
+                <div class="resource-details">
+                    <h3>Introduction to Algorithms</h3>
+                    <p>Computer Science · E-Book</p>
+                </div>
+
+                <span class="resource-date">Added 20 Nov 2026</span>
+
+            </div>
+
+            <div class="recent-resource">
+
+                <div class="resource-icon">📝</div>
+
+                <div class="resource-details">
+                    <h3>Academic Writing Guide</h3>
+                    <p>Communication Skills · PDF Resource</p>
+                </div>
+
+                <span class="resource-date">Added 15 Nov 2026</span>
+
+            </div>
+
+        </section>
+
+    </div>
+
+</main>
+
+</body>
+</html>

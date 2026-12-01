@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Northbridge International School</title>
+
+    <link rel="stylesheet" href="studentassignment.css">
+    <link rel="stylesheet" href="scroll-animations.css">
+</head>
+
+<body>
+    <!-- STUDENT DASHBOARD LAYOUT -->
+    <main class="student-layout">
+
+        <!-- SIDEBAR -->
+        <aside class="student-sidebar">
+
+    <input type="checkbox" id="sidebar-toggle" class="sidebar-toggle" aria-label="Toggle student menu">
+
+    <div class="sidebar-header">
+        <h3>Student Menu</h3>
+
+        <label for="sidebar-toggle" class="sidebar-toggle-label" aria-label="Toggle student menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+    </div>
+
+    <nav class="sidebar-links" aria-label="Student portal navigation">
+        <a href="student.html">Dashboard</a>
+        <a href="studentprofile.html">My Profile</a>
+        <a href="studentcourses.html">Courses</a>
+        <a href="studentgrade.html">Grades</a>
+        <a href="studenttimetable.html">Timetable</a>
+        <a href="studentassignment.html" class="active">Assignments</a>
+        <a href="studentannouncement.html">Announcements</a>
+        <a href="studentlibrary.html">Digital Library</a>
+        <a href="studentfaculty.html">Faculty Directory</a>
+        <a href="studentevents.html">Event Calendar</a>
+        <a href="studentsettings.html">Settings</a>
+        <a href="login.html" class="logout">Log Out</a>
+    </nav>
+
+</aside>
+
+
+<!-- MAIN CONTENT -->
+<div class="student-content">
+
+    <div class="assignment-heading">
+        <h1>My Assignments</h1>
+        <p>Keep track of your coursework and submission deadlines.</p>
+    </div>
+
+    <!-- ASSIGNMENT OVERVIEW -->
+    <div class="assignment-overview">
+
+        <div class="assignment-stat">
+            <p>Total Assignments</p>
+            <h2>8</h2>
+        </div>
+
+        <div class="assignment-stat">
+            <p>Pending</p>
+            <h2>3</h2>
+        </div>
+
+        <div class="assignment-stat">
+            <p>Submitted</p>
+            <h2>5</h2>
+        </div>
+
+    </div>
+
+    <!-- ASSIGNMENT LIST -->
+    <section class="assignment-list">
+
+        <h2>All Assignments</h2>
+
+        <div class="assignment-item">
+
+            <div class="assignment-details">
+                <span>CSC 103</span>
+                <h3>Web Development Project</h3>
+                <p>Create a responsive website using HTML and CSS.</p>
+                <small>Due: 10 December 2026</small>
+            </div>
+
+            <div class="assignment-status pending">
+                Pending
+            </div>
+
+        </div>
+
+        <div class="assignment-item">
+
+            <div class="assignment-details">
+                <span>CSC 102</span>
+                <h3>Programming Exercise</h3>
+                <p>Complete the introductory programming exercises.</p>
+                <small>Due: 15 December 2026</small>
+            </div>
+
+            <div class="assignment-status pending">
+                Pending
+            </div>
+
+        </div>
+
+        <div class="assignment-item">
+
+            <div class="assignment-details">
+                <span>MTH 101</span>
+                <h3>Algebra Worksheet</h3>
+                <p>Complete the assigned algebra questions.</p>
+                <small>Due: 5 December 2026</small>
+            </div>
+
+            <div class="assignment-status submitted">
+                Submitted
+            </div>
+
+        </div>
+
+        <div class="assignment-item">
+
+            <div class="assignment-details">
+                <span>GST 101</span>
+                <h3>Communication Skills Report</h3>
+                <p>Prepare a short report on effective communication.</p>
+                <small>Due: 2 December 2026</small>
+            </div>
+
+            <div class="assignment-status submitted">
+                Submitted
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- REMINDER -->
+    <div class="assignment-reminder">
+        <h3>Stay on Track!</h3>
+        <p>Remember to complete your assignments before their deadlines.</p>
+    </div>
+
+</div>
+
+</main>
+
+</body>
+</html>
